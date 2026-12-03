@@ -42,9 +42,12 @@ Amidst the '90s teenage campiness of the movie we appreciate its realistic refer
 
 P.S. *It's Cyber-something around here most days, use code TECHNICOLOR for a discount.*
 
+{% if page.layout == 'post' %}
 ---
 
 ##### Afterword:
 
 <span class="small">Stemming from a technicolor dream a few years back and inspired further by the film's 30th anniversary this poster creation is just something we thought would be neat to have. Put together with photos of real books, a bit of artistic license (since the film's script writers also took a bit of liberty on what exactly the titles were based on), and no AI use. A labor of love for fans and nerds alike highlighting one of our favorite realistic references in the movie.</span>
+
+{% endif %}
 
